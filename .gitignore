@@ -1,0 +1,25 @@
+# dependencies
+**/node_modules/
+
+# env / secrets
+**/.env
+**/.env.local
+**/.env.*.local
+
+# build and logs
+**/dist/
+**/build/
+**/*.log
+
+# os/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# runtime uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# local scratch
+frontend-live-test/
